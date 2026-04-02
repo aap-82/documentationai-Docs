@@ -1,0 +1,128 @@
+---
+title: Core Features of ABE Platform
+description: Explore the essential tools and capabilities designed to support self-paced learning and professional development in the construction sector.
+---
+
+## Overview
+
+The ABE Platform empowers your building journey with recognised training across Australia. You access a comprehensive suite of features tailored for owner builders, white card certification, and CPD courses. Key capabilities include self-paced study, interactive expert content, robust progress tracking, and seamless certification.
+
+<Columns cols={2}>
+  <Card title="Self-Paced Study" icon="clock" href="/quickstart">
+    Learn anytime, anywhere with flexible online modules.
+  </Card>
+  <Card title="Expert Trainers" icon="users" href="/authentication">
+    Benefit from real-world experience shared by industry professionals.
+  </Card>
+  <Card title="Progress Tracking" icon="trending-up" href="/guides">
+    Monitor your advancement with detailed analytics.
+  </Card>
+  <Card title="Instant Certification" icon="award" href="/configuration">
+    Receive digital certificates upon course completion.
+  </Card>
+</Columns>
+
+<Callout kind="info">
+  All courses comply with Australian state-specific requirements for owner builder permits, white cards, and CPD points.
+</Callout>
+
+## Self-Paced Online Study Environment
+
+Dive into a fully online environment designed for your schedule. Enroll in courses like WA Owner Builder or NSW White Card and study at your own pace. No fixed class times—complete modules when it suits you.
+
+<Steps>
+  <Step title="Enroll" icon="user-plus">
+    Create your account and select a course from the dashboard.
+
+    ```bash
+    # Access via dashboard
+    Visit https://dashboard.example.com/enroll/wa-owner-builder
+    ```
+  </Step>
+  <Step title="Start Learning" icon="play">
+    Begin with introductory modules and set your daily goals.
+  </Step>
+  <Step title="Resume Anytime" icon="save">
+    Progress syncs across devices, so pick up where you left off.
+  </Step>
+</Steps>
+
+## Interactive Modules and Expert Trainer Content
+
+Engage with dynamic content featuring videos, quizzes, and downloadable resources from expert trainers. Modules adapt to your knowledge level, providing real-world scenarios for construction professionals.
+
+<Tabs>
+  <Tab title="Video Lessons" icon="video">
+    Watch trainer-led sessions on permit applications and site safety.
+
+    ```
+    Example module structure:
+    - Video: 15min overview
+    - Quiz: 10 questions
+    - Resources: PDF checklists
+    ```
+  </Tab>
+  <Tab title="Interactive Quizzes" icon="check-circle">
+    Test your understanding with scenario-based assessments.
+
+    <Image
+      src="https://via.placeholder.com/800x400/8f3d3a/ffffff?text=Quiz+Interface"
+      alt="Interactive quiz interface showing construction safety questions"
+      width="800"
+      height="400"
+    />
+  </Tab>
+  <Tab title="Downloadable Resources" icon="download">
+    Access templates for owner builder applications and insurance checklists.
+  </Tab>
+</Tabs>
+
+## Progress Tracking and Assessment Tools
+
+Track your journey with intuitive dashboards. View completion percentages, quiz scores, and time spent. Automated assessments provide instant feedback to reinforce learning.
+
+```mermaid
+graph TD
+    A[Start Course] --> B[Complete Module]
+    B --> C{Take Quiz?}
+    C -- Yes --> D[Pass Quiz]
+    C -- No --> B
+    D --> E[Track Progress]
+    E --> F[Course Complete]
+```
+
+<Expandable title="Advanced Tracking Features" default-open="false">
+  Customize reports for CPD compliance. Export data in PDF or CSV format for your records.
+
+  <CodeGroup tabs="Dashboard API,Export">
+    ```javascript
+    // Fetch progress via API
+    const progress = await fetch('https://api.example.com/v1/progress', {
+      headers: { Authorization: `Bearer ${YOUR_TOKEN}` }
+    });
+    const data = await progress.json();
+    console.log(`Completion: ${data.percent}%`);
+    ```
+    ```bash
+    # Export progress report
+    curl -H "Authorization: Bearer YOUR_TOKEN" \
+         https://api.example.com/v1/progress/export.csv > my-progress.csv
+    ```
+  </CodeGroup>
+</Expandable>
+
+## Certification Issuance and Course Completion
+
+Upon finishing all modules and passing assessments, receive your digital certificate instantly. Downloadable and verifiable, it's ready for permit applications or license renewals.
+
+<Callout kind="success">
+  Certificates are issued 24/7 and include QR codes for instant validation.
+</Callout>
+
+| Course Type     | Completion Time | Certificate Validity |
+|-----------------|-----------------|----------------------|
+| Owner Builder  | 6-12 hours     | 5 years             |
+| White Card     | 2 hours        | Lifetime            |
+| CPD Bundle     | Varies         | Annual renewal      |
+
+Ready to start? [Enroll now](/quickstart) and empower your building journey.
